@@ -58,7 +58,7 @@ O Claude web e o app do Claude não deixam colocar a chave no cabeçalho `Author
 2. Dê um nome (ex.: *Ducke CRM*) e informe a URL `https://crm-api-prod.ducke.com.br/mcp`.
 3. Em **Authentication**, deixe **Sign in now** (o Claude mostra *Detected*). Em **OAuth client**, deixe **Use Claude's published identity**, a opção recomendada; **Register automatically** também funciona. Não é preciso adicionar cabeçalho.
 4. Clique em **Conectar**. Abre a tela **Autorizar conector** do Ducke CRM. Se você não estiver logado, entre com sua conta (e escolha a empresa, se tiver mais de uma); depois do login, a tela volta sozinha.
-5. Confira o nome do chat e a empresa e clique em **Permitir**. Você volta ao Claude com o conector conectado e as ferramentas listadas. **Cancelar** volta ao Claude sem dar acesso.
+5. Confira o nome do chat e a empresa e clique em **Permitir**. Com a identidade publicada, o nome vem seguido do site que publicou essa identidade, como **Claude (claude.ai)**: se aparecer outro site entre parênteses, quem pede o acesso não é o Claude, então clique em **Cancelar**. Você volta ao Claude com o conector conectado e as ferramentas listadas. **Cancelar** volta ao Claude sem dar acesso.
 
 <img src="/prints/mcp-oauth-authorize.png" alt="Tela Autorizar conector do Ducke CRM pedindo para permitir o acesso do Claude" style={{ borderRadius: '0.5rem' }} />
 
@@ -74,7 +74,7 @@ Outros chats de IA com conectores por login (OAuth) seguem os mesmos passos, com
 
 ### Conectores autorizados
 
-Abaixo das chaves, a lista **Conectores autorizados** mostra os chats conectados por login: o **Conector** (ex.: *Claude*), quem autorizou, quando e o **Último uso**. **Revogar** desliga o conector na hora; para usar de novo, é preciso conectar e autorizar outra vez. Só perfis com permissão de exclusão em Chaves de Acesso API veem o botão.
+Abaixo das chaves, a lista **Conectores autorizados** mostra os chats conectados por login: o **Conector** (ex.: *Claude (claude.ai)*), quem autorizou, quando e o **Último uso**. **Revogar** desliga o conector na hora; para usar de novo, é preciso conectar e autorizar outra vez. Só perfis com permissão de exclusão em Chaves de Acesso API veem o botão.
 
 ### Conectar com a chave no cabeçalho
 
