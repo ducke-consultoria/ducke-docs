@@ -199,7 +199,12 @@ As mensagens saem da **linha de telefone** de um dispositivo (`deviceId`, da lis
 
 ### Chamadas demais de uma vez
 
-A ferramenta MCP e a API dividem um limite de **60 chamadas por minuto** por endereço IP de quem chama. Quando você passa dele, por exemplo ao atualizar muitos cards seguidos, a chamada é recusada antes de fazer qualquer coisa:
+Cada integração tem um limite de **60 chamadas por minuto**:
+
+- **Com chave de acesso** (API, ou MCP com a chave no cabeçalho), o limite é por endereço IP de quem chama.
+- **Com conector por login** (Claude web, app do Claude e outros chats), o limite é de cada conector. As chamadas de outras empresas, ou de outra pessoa da sua empresa com o próprio conector, não gastam o seu limite, mesmo que o Claude chame de um endereço compartilhado. A renovação automática do acesso também nunca é barrada por esse limite.
+
+Quando você passa dele, por exemplo ao atualizar muitos cards seguidos, a chamada é recusada antes de fazer qualquer coisa:
 
 - **O card fica onde está.** Nada muda: nem o estágio, nem o responsável, nem as anotações, nem as etiquetas, e nenhuma cópia é criada.
 - **Não é uma falha do card.** A resposta tem `code: "RATE_LIMITED"` e pede para ir mais devagar. Não mande o card para um estágio de erro: espere e mande a mesma chamada de novo.
@@ -210,7 +215,7 @@ A ferramenta MCP e a API dividem um limite de **60 chamadas por minuto** por end
 | API | Status `429`, cabeçalho `Retry-After` e o corpo `{ "error": "Too many requests: slow down and send it again in 30 seconds. Nothing was changed.", "code": "RATE_LIMITED", "retryAfter": 30 }` |
 | Ferramenta MCP | Resultado da ferramenta com `isError: true` e, no texto, o mesmo corpo da API. Outras chamadas do protocolo (como `tools/list`) recebem `429` com um erro JSON-RPC que traz esse corpo em `data` |
 
-As chamadas pela ferramenta MCP e pela API contam juntas: gastar o limite numa delas também segura a outra até o tempo de `retryAfter` passar. Os outros erros (`Lead not found`, `Stage not found`…) continuam com a mensagem deles e nunca trazem `RATE_LIMITED`.
+Com chave de acesso, as chamadas pela ferramenta MCP e pela API contam juntas: gastar o limite numa delas também segura a outra até o tempo de `retryAfter` passar. Os outros erros (`Lead not found`, `Stage not found`…) continuam com a mensagem deles e nunca trazem `RATE_LIMITED`.
 
 ## Segurança
 
