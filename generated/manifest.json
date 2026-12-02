@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T16:10:51.635Z",
+  "capturedAt": "2026-12-01T21:46:34.180Z",
   "prints": [
     {
       "id": "sign",
@@ -198,6 +198,15 @@
       "printFile": "leads-acoes-em-massa.png",
       "kind": "leads-bulk-bar",
       "mdxPath": "/prints/leads-acoes-em-massa.png"
+    },
+    {
+      "id": "leads-bulk-progress",
+      "module": "leads",
+      "title": "Ação em massa em andamento (toast de progresso)",
+      "crmRoute": "/leads",
+      "printFile": "leads-acoes-em-massa-progresso.png",
+      "kind": "leads-bulk-progress",
+      "mdxPath": "/prints/leads-acoes-em-massa-progresso.png"
     },
     {
       "id": "chat",
