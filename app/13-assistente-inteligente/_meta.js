@@ -16,5 +16,6 @@ export default {
     '11-redirecionamentos': 'Criar Redirecionamentos Condicionais',
     '12-teste-simulacao': 'Testar e Simular o Assistente',
     '13-monitoramento': 'Monitorar Transações e Uso de IA',
-    '14-criar-assistente-agendamento': 'Criar Assistente para Agendamentos'
+    '14-criar-assistente-agendamento': 'Criar Assistente para Agendamentos',
+    '15-copias-ducke-ai': 'Cópias do Ducke AI'
 } 
