@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T21:46:34.180Z",
+  "capturedAt": "2026-12-02T13:05:04.646Z",
   "prints": [
     {
       "id": "sign",
@@ -657,6 +657,15 @@
       "printFile": "assistants-test-panel.png",
       "kind": "assistants-test-panel",
       "mdxPath": "/prints/assistants-test-panel.png"
+    },
+    {
+      "id": "assistant-ai-copy-diff",
+      "module": "assistentes",
+      "title": "Cópia do Ducke AI com a janela Diferenças",
+      "crmRoute": "/assistants",
+      "printFile": "assistente-copia-ducke-ai-diferencas.png",
+      "kind": "assistant-ai-copy-diff",
+      "mdxPath": "/prints/assistente-copia-ducke-ai-diferencas.png"
     },
     {
       "id": "setup-tags",

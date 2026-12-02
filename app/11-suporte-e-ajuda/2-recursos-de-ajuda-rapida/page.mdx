@@ -27,6 +27,8 @@ Ele pode:
 - Explicar erros dos avisos (toasts), inclusive com a ação **Explicar**
 - Explicar erros de **mensagem que não saiu** no chat: no ícone de erro da mensagem, use **Explicar com o Ducke AI**. O assistente usa o erro do canal (WhatsApp, Instagram ou outra integração) para dizer se você precisa mudar a forma de enviar (por exemplo, janela de 24 horas fechada) ou se parece falha do produto
 - Abrir o formulário de **novo lead**, **novo agendamento** ou **nova campanha** já preenchido (veja [Pedir ao Ducke AI para preencher um formulário](#pedir-ao-ducke-ai-para-preencher-um-formulario))
+- Alterar dados de uma **oportunidade** sem salvar, para você conferir antes (veja [Pedir ao Ducke AI para alterar uma oportunidade](#pedir-ao-ducke-ai-para-alterar-uma-oportunidade))
+- Montar ou ajustar um **Assistente Inteligente** numa cópia, sem mexer no que já está funcionando (veja [Pedir ao Ducke AI para montar um assistente](#pedir-ao-ducke-ai-para-montar-um-assistente))
 - Gerar um **relatório JSON** para enviar ao [suporte humanizado](/11-suporte-e-ajuda/1-suporte-humanizado)
 
 ![Ducke AI](/prints/ai-support-chat.png)
@@ -43,7 +45,27 @@ Peça, por exemplo: "cria um lead João, telefone 11999999999, na origem Site". 
 - Para o lead, o Ducke AI pode indicar nome, telefone, origem e etapa. Se a origem ou a etapa citada não existir, o modal abre na origem atual, sem etapa escolhida.
 - Para o agendamento, pode indicar descrição, data e horário. Para a campanha, o nome e a origem e etapa cujos leads formam o público; pedidos como "cria uma campanha para a etapa que mais tem leads no meu quadro" são resolvidos pelo Ducke AI consultando o funil, e ele diz qual etapa escolheu.
 - Só vale para quem tem permissão de **escrita** na tela: sem ela, o Ducke AI explica que você não pode criar aquilo e nenhum formulário abre.
-- Informações que o Ducke AI não entende como campo do formulário são ignoradas.
+- Na resposta, o Ducke AI lista os campos que preencheu e pergunta se está tudo certo. Quem salva é você, no botão **Salvar** do modal; se fechar sem salvar, nada é criado.
+- Informações que não são campo do formulário não são preenchidas: o cartão mostra **Não preenchido** com esses campos e o Ducke AI explica o motivo.
+
+### Pedir ao Ducke AI para alterar uma oportunidade
+
+Peça, por exemplo, com a oportunidade aberta: "altera o CNPJ dessa oportunidade para 12.345.678/0001-90". O Ducke AI abre a janela da oportunidade, em qualquer tela, com os campos alterados e **sem salvar**. No topo da aba **Dados** aparece o aviso **O Ducke AI preencheu estes campos sem salvar**, com cada campo no formato "antes → depois". Na resposta, ele diz o que alterou e pergunta se está certo e se pode salvar.
+
+- Confira e clique em **Salvar** para gravar. Se fechar a janela e descartar as alterações, a oportunidade continua como estava.
+- O Ducke AI pode alterar nome, descrição, CNPJ/CPF, segmento, CEP, endereço, bairro, cidade, estado, país, valor, quantidade de funcionários, faturamento e data de nascimento.
+- Vale só para oportunidades que você consegue abrir no quadro e para quem tem permissão de **escrita** em Oportunidades.
+
+### Dados que o Ducke AI não preenche
+
+O Ducke AI não preenche nem altera dados sensíveis: usuários, perfis e permissões, responsáveis por um registro, situação da oportunidade (ganha ou perdida) e motivo da perda, cobrança, pagamentos e cartões, integrações, dispositivos, tokens, senhas e chaves de API. Quando o pedido envolve um desses dados, ou uma tela que ele ainda não sabe preencher, ele avisa e explica como fazer na tela certa.
+
+### Pedir ao Ducke AI para montar um assistente
+
+Peça, por exemplo: "monta um assistente que dá boas-vindas, pergunta o nome do cliente e transfere para um atendente" ou "no assistente Atendimento, deixa o agente mais breve". O Ducke AI nunca altera um assistente que já existe: ele cria uma **cópia** marcada como **Cópia do Ducke AI**, faz as mudanças nela e responde com o link e a lista do que montou ou mudou. A cópia não fica ligada a nenhuma origem, dispositivo, campanha ou publicação, então a operação atual continua igual até você ligá-la. Veja [Cópias do Ducke AI](/13-assistente-inteligente/15-copias-ducke-ai).
+
+- Precisa de permissão de **escrita** em Assistentes; sem ela, o Ducke AI explica que falta acesso.
+- Ele monta blocos de mensagem, agente (com caminhos e variáveis), transferência para humano e fim. Blocos que dependem de configurações da operação (API, agendamento, tags, mover oportunidade, notificação por WhatsApp, captura de dados e mídia) ficam para você configurar no editor, e o Ducke AI avisa quais são.
 
 ### Limite de uso
 
@@ -69,6 +91,14 @@ Há um limite por período em **créditos** do Ducke AI. Cada resposta desconta 
 ## Quando falar com o suporte humano
 
 Se o assistente de suporte indicar um possível problema do produto, baixe o relatório JSON e envie-o ao [suporte humanizado](/11-suporte-e-ajuda/1-suporte-humanizado) junto com o passo a passo do que você tentou.
+
+Você também pode pedir o relatório depois, mesmo que tenha aberto o Ducke AI pelo cabeçalho ou recarregado a página: o arquivo leva o último erro que apareceu nesta aba. Ele traz:
+
+- **O erro:** a mensagem, a data e hora e um código da requisição que o suporte usa para achar o registro do erro no servidor.
+- **A tela** em que você estava.
+- **O que você estava fazendo:** as suas últimas ações nesta aba (até 20, dos últimos 30 minutos), como "mover 370 oportunidades para outra origem", com o resultado de cada uma. Em ações em massa, vai junto a quantidade de oportunidades e o motivo da falha.
+
+O arquivo não leva senhas, tokens, telefones e e-mails, e das ações não vai nada do que você digitou nos campos: só a tela, o tipo de ação, a quantidade de registros e o resultado.
 
 <Callout type="info">
 Explore o assistente de suporte e esta documentação antes de abrir um chamado. Muitas dúvidas se resolvem em poucos minutos.

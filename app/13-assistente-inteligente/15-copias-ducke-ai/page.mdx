@@ -1,0 +1,30 @@
+---
+title: 'Cópias do Ducke AI'
+order: 15
+---
+
+# Cópias do Ducke AI
+
+Quando você pede ao **Ducke AI** para montar ou ajustar um assistente, ele trabalha numa cópia. O editor salva cada mudança na hora, então mexer no assistente original mudaria na mesma hora o atendimento que está funcionando. Com a cópia, o original fica igual e continua ligado às mesmas origens e dispositivos.
+
+<img src="/prints/assistente-copia-ducke-ai-diferencas.png" alt="Janela Diferenças de uma cópia do Ducke AI no editor de assistentes, com blocos adicionados, removidos e alterados" style={{ borderRadius: '0.5rem' }} />
+
+## Como reconhecer uma cópia
+
+- Na lista de **Assistentes**, a cópia aparece com o selo **Cópia do Ducke AI** e, embaixo do nome, **Cópia de** e o nome do original. O nome da cópia termina em "(cópia Ducke IA)".
+- No editor, o mesmo selo aparece ao lado do nome, com um link para abrir o original.
+- Um assistente que o Ducke AI montou do zero também leva o selo, sem original.
+
+## Ver as diferenças
+
+No editor da cópia, clique em **Diferenças**. A janela lista:
+
+- **Blocos adicionados**: blocos que existem só na cópia.
+- **Blocos removidos**: blocos do original que não estão na cópia.
+- **Blocos alterados**: para cada bloco, o que mudou (por exemplo, as instruções do agente ou o texto da mensagem), com o valor de **Antes** e o de **Depois**. Se o bloco mudou de nome, o nome antigo aparece embaixo.
+
+Configurações que podem ter dados sigilosos, como cabeçalhos e corpo do bloco API, não aparecem na lista.
+
+## Usar a cópia
+
+A cópia só atende depois que você a liga a uma origem ou a um dispositivo, como qualquer assistente (veja [Configurar Origem de Mensagens](/13-assistente-inteligente/03-configurar-origem)). Antes de ligar, teste com o botão **Testar**. Você também pode continuar editando a cópia no editor ou pedir mais ajustes ao Ducke AI, que só altera cópias feitas por ele.
