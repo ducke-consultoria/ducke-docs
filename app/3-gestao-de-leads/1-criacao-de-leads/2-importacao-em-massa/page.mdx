@@ -77,6 +77,15 @@ Para **mover estágio** em massa, inclua coluna de **estágio** (nome igual ao d
 
 Se algumas linhas falharem, o job termina como **Concluída com erros**. Em **Configurações → Importações**, abra o detalhe e **baixe as linhas com erro** (CSV disponível por **30 dias** após a conclusão), corrija a planilha e importe de novo.
 
+## Quando a importação termina com erro
+
+Com o assistente aberto, ao fim de uma importação **Concluída com erros**, **Falhou** ou **Expirada** aparece um aviso no canto da tela com quantas linhas deram problema (ex.: “12 de 340 linhas com erro”) e dois botões:
+
+- **Explicar com o Ducke AI** — abre o Ducke AI já com aquela importação. Ele lê os dados da importação e diz em qual linha, coluna e campo está o problema, qual valor chegou, o que era esperado e como corrigir a planilha. Exemplo: “Linha 3: a coluna *status* tem `EM ANDAMENTO`; use OPEN, WON ou LOST (ou Aberto, Ganho, Perdido).”
+- **Ver importações** — abre **Configurações → Importações e exportações** já com o detalhe dessa importação.
+
+Depois, você também pode perguntar ao Ducke AI em qualquer tela (ex.: “por que minha última importação falhou?”). Ele só enxerga as importações que você vê em Configurações: o dono da operação vê todas; os demais membros, as que eles mesmos enviaram.
+
 ## Filtrar oportunidades por importação
 
 No quadro de leads, use o filtro **Importação** para ver só as oportunidades criadas ou atualizadas por um job específico.
