@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T04:46:27.400Z",
+  "capturedAt": "2026-12-10T14:41:15.195Z",
   "prints": [
     {
       "id": "sign",
@@ -234,6 +234,15 @@
       "printFile": "chat-attach-preview.png",
       "kind": "chat-attach-preview",
       "mdxPath": "/prints/chat-attach-preview.png"
+    },
+    {
+      "id": "chat-instagram-window",
+      "module": "chat",
+      "title": "Chat — contador da janela de 24 horas do Instagram",
+      "crmRoute": "/chat?conversationId=conv-ig-window-e2e",
+      "printFile": "chat-instagram-window.png",
+      "kind": "chat-instagram-window",
+      "mdxPath": "/prints/chat-instagram-window.png"
     },
     {
       "id": "notas-mencao",
