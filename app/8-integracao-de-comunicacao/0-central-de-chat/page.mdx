@@ -101,6 +101,20 @@ Fora da janela de 24 horas do WhatsApp nenhuma dessas opções aparece: só é p
 
 No Instagram a regra é a mesma, mas sem templates: quando a última mensagem do cliente tem mais de 24 horas, o campo de texto e os anexos dão lugar ao aviso "A janela de 24 horas do Instagram fechou. Aguarde o cliente enviar uma nova mensagem.". Enviar mensagens não estende a janela; só uma nova mensagem do cliente a reabre.
 
+#### Contador da janela no Instagram
+
+Nas conversas do Instagram, o cabeçalho mostra um relógio com o tempo que falta para a janela fechar, em horas, minutos e segundos (por exemplo, `01:24:58`), entre **Criar Oportunidade** e a bolinha do assistente.
+
+<img src="/prints/chat-instagram-window.png" alt="Conversa do Instagram com o contador da janela de 24 horas em amarelo no cabeçalho, entre Criar Oportunidade e a bolinha do assistente" style={{ borderRadius: '0.5rem' }} />
+
+- O tempo conta a partir da última mensagem recebida do cliente e diminui a cada segundo, sem recarregar a página.
+- Quando o cliente envia uma nova mensagem, o contador volta para 24 horas na hora, mesmo com a conversa aberta. Mensagens enviadas pela equipe e reações não reiniciam o contador.
+- Recarregar a página ou trocar de conversa não reinicia a contagem: cada conversa mostra o tempo que realmente falta.
+- A cor indica a urgência: neutra com mais de 2 horas, **amarela** com menos de 2 horas e **vermelha** com menos de 30 minutos.
+- Quando o tempo acaba, o contador mostra **Janela encerrada** e o campo de mensagem dá lugar ao aviso de janela fechada.
+
+Passe o mouse sobre o contador para ver quando a janela encerra. Nas conversas do WhatsApp o contador continua como antes, em horas e minutos.
+
 ## Fluxo de trabalho típico
 
 1. Selecione uma conversa na lista.
