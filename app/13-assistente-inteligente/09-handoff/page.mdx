@@ -10,3 +10,13 @@ order: 9
 3. Defina condições de acionamento, se necessário (ex.: quando variável `urgente` for verdadeira).
 4. Ao atingir o bloco, a conversa será roteada para um atendente humano.
 5. No histórico do CRM, o ícone de handoff indica qual bloco gerou a transferência. 
+## Transferência automática quando o assistente se repete
+
+Às vezes o contato do outro lado também é um robô (por exemplo, o atendimento automático de outra empresa). Cada mensagem dele dispara o seu assistente, que pode acabar mandando a mesma mensagem várias vezes sem sair do lugar. Para evitar esse ciclo, o Ducke CRM tem uma trava automática, que vale para qualquer assistente, no WhatsApp e no Instagram:
+
+1. O assistente pode mandar o mesmo texto até **3 vezes** na conversa (a mensagem e duas repetições). Uma pessoa que não entendeu a pergunta continua sendo atendida normalmente.
+2. Na **4ª vez** que o assistente iria mandar exatamente o mesmo texto, a mensagem **não é enviada**.
+3. O assistente é desligado naquela conversa e ela é transferida para um atendente humano, como no bloco **Handoff**: no **Chat**, a conversa aparece com o ícone de transferência e a indicação de que precisa de ação. Mensagens novas do contato não disparam mais o assistente.
+4. Depois de olhar a conversa, se quiser devolvê-la ao assistente, clique no botão de status do assistente no topo da conversa. A contagem recomeça a partir daí.
+
+A contagem considera as mensagens do assistente das últimas 24 horas. Uma mensagem enviada por alguém da equipe, por campanha ou pela API também recomeça a contagem. Maiúsculas e espaços extras não fazem diferença na comparação.
