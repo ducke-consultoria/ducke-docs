@@ -24,7 +24,7 @@ Importe centenas ou milhares de oportunidades por **planilha XLSX, XLS ou CSV**.
 
 <img src="/prints/leads-import-mapping.png" alt="Passo de mapeamento de colunas da planilha" style={{ borderRadius: '0.5rem' }} />
 
-4. **Prévia** — revise amostra das linhas com as colunas mapeadas
+4. **Prévia** — revise amostra das linhas com as colunas mapeadas. Quando há colunas de telefone ou e-mail de contato, a coluna **Contatos** mostra, em cada linha, os contatos que serão criados e o que cada um recebe
 
 <img src="/prints/leads-import-preview.png" alt="Prévia das linhas mapeadas antes de confirmar" style={{ borderRadius: '0.5rem' }} />
 
@@ -40,6 +40,18 @@ Após confirmar, a importação entra na **fila**. O modal mostra o progresso e 
 
 Acompanhe também em **[Configurações → Importações](/10-configuracao-do-sistema/11-importacoes-de-planilha)** (histórico, detalhes, linhas com erro).
 
+## Como os contatos são montados
+
+Telefone, e-mail e nome do contato da mesma pessoa viram **um único contato**:
+
+- **Mesmo número no fim da coluna:** `telefone_1`, `email_1` e `nome_contato_1` formam um contato; `telefone_2`, `email_2` e `nome_contato_2`, outro. Vale também sem sublinhado (`Tel1`, `Email1`)
+- **Sem número:** as colunas se juntam pela ordem — o primeiro telefone com o primeiro e-mail
+- **O que sobra** (um e-mail sem telefone, por exemplo) vira um contato sozinho
+- **Nome:** cada contato usa a coluna de nome com o mesmo número; sem ela, o primeiro nome de contato da linha (ou *Importado*)
+- **Instagram:** cada usuário continua virando um contato próprio
+
+Exemplo: uma linha com 1 telefone e 2 e-mails cria 2 contatos — o primeiro com o telefone e o primeiro e-mail, o segundo só com o segundo e-mail.
+
 ## Políticas na confirmação
 
 | Opção | Padrão | Comportamento |
@@ -47,8 +59,8 @@ Acompanhe também em **[Configurações → Importações](/10-configuracao-do-s
 | **Oportunidade existente (CPF/CNPJ)** | Atualizar campos mapeados | Se o documento já existir na origem, atualiza só o que foi mapeado; célula vazia não apaga dado existente |
 | | Somente criar | Ignora linhas cujo documento já existe |
 | | Falhar a linha | Marca erro se o documento já existir |
-| **Contatos** | Evitar duplicatas | Não cria contato repetido (mesmo telefone/e-mail no lead), nem quando a própria planilha repete o valor; se o contato existente estiver sem nome, ele recebe o nome da planilha |
-| | Sempre adicionar | Cria contato para cada coluna mapeada |
+| **Contatos** | Evitar duplicatas | Não cria contato repetido (mesmo telefone/e-mail no lead), nem quando a própria planilha repete o valor; se o lead já tem um contato com o telefone (ou e-mail), ele é completado com o e-mail (ou telefone) da planilha e, se estiver sem nome, recebe o nome |
+| | Sempre adicionar | Cria um contato para cada par de telefone e e-mail, mesmo que já exista no lead |
 | **Tags** | Adicionar | Une tags da planilha às existentes |
 | | Substituir | Troca tags do lead pelas da linha mapeada |
 | **Ignorar outras origens** | Ativo | Busca CPF/CNPJ só na origem selecionada |
