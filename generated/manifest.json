@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-10T14:41:15.195Z",
+  "capturedAt": "2026-12-16T13:22:51.146Z",
   "prints": [
     {
       "id": "sign",
@@ -702,6 +702,15 @@
       "printFile": "clients.png",
       "kind": "page",
       "mdxPath": "/prints/clients.png"
+    },
+    {
+      "id": "clients-attachments",
+      "module": "clientes",
+      "title": "Anexos do cliente",
+      "crmRoute": "/clients",
+      "printFile": "clients-anexos.png",
+      "kind": "clients-attachments",
+      "mdxPath": "/prints/clients-anexos.png"
     },
     {
       "id": "products",
