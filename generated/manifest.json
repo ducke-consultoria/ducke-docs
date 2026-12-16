@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-16T13:22:51.146Z",
+  "capturedAt": "2026-12-16T15:11:24.872Z",
   "prints": [
     {
       "id": "sign",
@@ -189,6 +189,15 @@
       "printFile": "leads-campos-extras.png",
       "kind": "leads-extra-fields",
       "mdxPath": "/prints/leads-campos-extras.png"
+    },
+    {
+      "id": "leads-convert-client",
+      "module": "leads",
+      "title": "Converter oportunidade em cliente",
+      "crmRoute": "/leads",
+      "printFile": "leads-converter-em-cliente.png",
+      "kind": "leads-convert-client",
+      "mdxPath": "/prints/leads-converter-em-cliente.png"
     },
     {
       "id": "leads-bulk-bar",

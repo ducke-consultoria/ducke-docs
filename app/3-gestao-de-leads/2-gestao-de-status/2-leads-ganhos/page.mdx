@@ -12,8 +12,30 @@ Leads ganhos são aqueles que se tornaram clientes ou fecharam negócio. Este gu
 ## O que Acontece?
 
 - O lead ficará verde no sistema
-- Poderá ser movido para uma área específica de clientes
+- O botão **Converter em cliente** fica destacado na ficha, para levar os dados do lead para **Clientes**
 - Permanecerá no histórico para consulta
+
+## Converter em cliente
+
+A ação **Converter em cliente** fica na barra de ações da ficha da oportunidade, ao lado do status. Ela aparece em qualquer status (como ícone em leads abertos ou perdidos) e vira um botão destacado quando o lead está **Ganho**. Ganhar o lead não cria o cliente sozinho: a conversão é sempre feita por você.
+
+<img src="/prints/leads-converter-em-cliente.png" alt="Janela Converter em cliente com os dados da oportunidade preenchidos" style={{ borderRadius: '0.5rem' }} />
+
+1. Abra a oportunidade e clique em **Converter em cliente**.
+2. Confira os dados que serão copiados, já preenchidos e editáveis: nome, CPF/CNPJ, endereço (CEP, endereço, bairro, cidade e estado) e o **contato principal** (o primeiro contato da oportunidade: nome, e-mail e telefone).
+3. Clique em **Criar cliente**.
+
+O cliente aparece em **Clientes** com esses dados e guarda a oportunidade de origem. A ficha passa a mostrar o nome do cliente no lugar do botão (clique nele para abrir **Clientes**), e o **Histórico** registra **Convertido em cliente: nome do cliente**.
+
+### Cliente com o mesmo CPF/CNPJ
+
+Se já existe um cliente na operação com o mesmo CPF/CNPJ, a janela avisa e oferece **Vincular ao cliente existente** em vez de criar outro. Vincular liga a oportunidade a esse cliente e registra o histórico, sem alterar os dados dele. Assim, várias oportunidades da mesma pessoa ou empresa ficam no mesmo cliente, sem duplicar o cadastro.
+
+Uma oportunidade sem CPF/CNPJ sempre cria um cliente novo.
+
+### Quem pode converter
+
+Só quem tem permissão de **editar Clientes** vê o botão e pode converter. Para os demais perfis o botão não aparece.
 
 ## Dicas de Gestão
 
