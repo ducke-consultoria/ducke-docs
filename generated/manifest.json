@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-16T15:47:17.777Z",
+  "capturedAt": "2026-12-16T16:18:14.286Z",
   "prints": [
     {
       "id": "sign",
@@ -279,6 +279,15 @@
       "printFile": "setup-profile-push.png",
       "kind": "setup-profile-push",
       "mdxPath": "/prints/setup-profile-push.png"
+    },
+    {
+      "id": "setup-profile-horarios",
+      "module": "configuracao",
+      "title": "Perfil — horários disponíveis para agendamento",
+      "crmRoute": "/setup?tab=profile#availability",
+      "printFile": "setup-profile-horarios.png",
+      "kind": "setup-profile-availability",
+      "mdxPath": "/prints/setup-profile-horarios.png"
     },
     {
       "id": "install-app-dialog",
