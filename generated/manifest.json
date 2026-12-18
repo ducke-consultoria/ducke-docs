@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T11:25:26.215Z",
+  "capturedAt": "2026-12-18T11:48:01.708Z",
   "prints": [
     {
       "id": "sign",
@@ -36,6 +36,24 @@
       "printFile": "onboarding.png",
       "kind": "onboarding",
       "mdxPath": "/prints/onboarding.png"
+    },
+    {
+      "id": "onboarding-create-name",
+      "module": "inicio",
+      "title": "Criar operação: passo 1, nome",
+      "crmRoute": "/onboarding",
+      "printFile": "onboarding-create-name.png",
+      "kind": "onboarding-create-name",
+      "mdxPath": "/prints/onboarding-create-name.png"
+    },
+    {
+      "id": "onboarding-create-whatsapp",
+      "module": "inicio",
+      "title": "Criar operação: passo 2, WhatsApp oficial",
+      "crmRoute": "/onboarding",
+      "printFile": "onboarding-create-whatsapp.png",
+      "kind": "onboarding-create-whatsapp",
+      "mdxPath": "/prints/onboarding-create-whatsapp.png"
     },
     {
       "id": "home",

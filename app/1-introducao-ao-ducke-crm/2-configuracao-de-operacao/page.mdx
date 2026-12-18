@@ -19,10 +19,32 @@ Uma operação é o ambiente principal onde você gerencia leads e equipe. Pode 
 
 ## Primeiro acesso
 
-1. Após o login, se você ainda não tiver operação vinculada, o sistema exibe o fluxo de **onboarding**.
-2. Se já existir operação, clique nela na lista para entrar (cada item pode indicar se você é dono, se está em trial ou se o acesso está bloqueado).
-3. Se for o primeiro uso, clique em **Criar Operação** e informe nome da operação, grupo e origem iniciais.
+1. Após o login, se você ainda não tiver operação vinculada, o sistema já abre a criação de operação.
+2. Se já existir operação, clique nela na lista para entrar (cada item pode indicar se você é dono, se está em trial ou se o acesso está bloqueado). Para criar outra, clique em **Criar Operação** abaixo da lista.
 
-Recomendamos começar usando o nome da sua empresa como operação para facilitar a organização.
+## Criar uma operação passo a passo
 
-Após a configuração inicial, crie mais grupos e origens em **Leads** conforme necessário.
+A criação tem três passos, com o indicador **Passo 1 de 3** no topo. O botão **Voltar** retorna ao passo anterior enquanto a operação ainda não foi criada.
+
+### Passo 1: nome da operação
+
+Informe só o nome da operação. Recomendamos usar o nome da empresa ou da unidade, por exemplo "Ducke Vendas". Clique em **Continuar**.
+
+<img src="/prints/onboarding-create-name.png" alt="Passo 1 da criação de operação, com o campo Nome da operação" style={{ borderRadius: '0.5rem' }} />
+
+O sistema cria sozinho o grupo **Geral** com a origem **Principal** (com as etapas padrão do funil), então você não precisa configurar grupo e origem para começar.
+
+### Passo 2: WhatsApp oficial
+
+Na pergunta **Deseja conectar o WhatsApp oficial agora?**:
+
+- **Sim, conectar**: a operação é criada e abre a janela de conexão do WhatsApp pela Meta (Embedded Signup), já com o nome do dispositivo preenchido com o nome da operação. Ao concluir a conexão, o CRM abre. Se você fechar a janela sem concluir, pode tentar de novo em **Conectar WhatsApp** ou seguir em **Pular**.
+- **Não, pular**: a operação é criada sem WhatsApp. Você pode conectar depois em **Configurações › Dispositivos**.
+
+<img src="/prints/onboarding-create-whatsapp.png" alt="Passo 2 da criação de operação, perguntando se deseja conectar o WhatsApp oficial" style={{ borderRadius: '0.5rem' }} />
+
+### Passo 3: carregando o CRM
+
+O sistema mostra **Preparando seu CRM…** e entra na nova operação. Uma operação nova começa no período de teste, e o aviso do período de teste aparece antes de abrir o CRM.
+
+Depois, crie mais grupos e origens em **Oportunidades** conforme necessário.
