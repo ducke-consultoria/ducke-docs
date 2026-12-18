@@ -51,6 +51,18 @@ O cabeçalho do relatório mostra **Total convertidos**, a soma dos ganhos de to
 
 <img src="/prints/report-lead-conversion-by-user.png" alt="Relatório Desempenho de Usuário" style={{ borderRadius: '0.5rem' }} />
 
+### Oportunidades Recebidas por Usuário
+
+Quantas oportunidades entraram para cada usuário numa origem no período e quantas ele já trabalhou. Responde a pergunta "quantas oportunidades entraram para mim na origem X?".
+
+<img src="/prints/report-leads-received-by-user.png" alt="Relatório Oportunidades Recebidas por Usuário com as colunas Usuário, Recebidas, Trabalhadas e Trabalhadas (%)" style={{ borderRadius: '0.5rem' }} />
+
+- **Grupo** e **origem** são obrigatórios (escolha o grupo primeiro para listar as origens).
+- **Recebidas:** oportunidades da origem criadas no período do calendário que têm o usuário como responsável. Uma oportunidade com dois responsáveis conta para os dois.
+- **Trabalhadas:** das recebidas, as que tiveram alguma interação depois de criadas: mensagem, agendamento, mudança de etapa, anotação ou abertura de e-mail de campanha. Mover oportunidades em massa também conta como interação.
+- **Trabalhadas (%):** trabalhadas ÷ recebidas. Exemplo: 10 recebidas e 6 trabalhadas mostram 60%.
+- Opcionalmente filtre por usuários; com **Equipe** em **Sim**, entram também os subordinados dos usuários escolhidos. Quem não é proprietário da operação vê só a si e à sua equipe.
+
 ### Oportunidades atrasadas por usuário
 
 Lista oportunidades fora do SLA do estágio (dias sem interação ≥ dias configurados no estágio). A coluna **Dias sem interação** é o contador; o relatório só inclui quem já passou do limite. Para um gráfico de todas as oportunidades abertas por esse contador, use o Ducke AI — ele não substitui este relatório pelo de atraso.

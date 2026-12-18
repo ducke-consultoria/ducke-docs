@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T15:24:02.515Z",
+  "capturedAt": "2026-12-18T15:47:02.143Z",
   "prints": [
     {
       "id": "sign",
@@ -603,6 +603,15 @@
       "printFile": "report-lead-conversion-by-user.png",
       "kind": "report-view",
       "mdxPath": "/prints/report-lead-conversion-by-user.png"
+    },
+    {
+      "id": "report-leads-received-by-user",
+      "module": "relatorios",
+      "title": "Oportunidades Recebidas por Usuário",
+      "crmRoute": "/reports",
+      "printFile": "report-leads-received-by-user.png",
+      "kind": "report-view",
+      "mdxPath": "/prints/report-leads-received-by-user.png"
     },
     {
       "id": "report-overdue-leads-by-user",
