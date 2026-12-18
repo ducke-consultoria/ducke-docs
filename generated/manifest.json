@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T10:46:45.623Z",
+  "capturedAt": "2026-12-18T11:07:57.915Z",
   "prints": [
     {
       "id": "sign",
@@ -513,6 +513,15 @@
       "printFile": "setup-device-meta-connection-error.png",
       "kind": "setup-device-meta-connection-error",
       "mdxPath": "/prints/setup-device-meta-connection-error.png"
+    },
+    {
+      "id": "setup-device-payment-method",
+      "module": "setup",
+      "title": "Dispositivo WhatsApp: sem método de pagamento",
+      "crmRoute": "/setup?tab=devices",
+      "printFile": "setup-device-payment-method.png",
+      "kind": "setup-device-payment-method",
+      "mdxPath": "/prints/setup-device-payment-method.png"
     },
     {
       "id": "reports",

@@ -38,6 +38,16 @@ Para resolver, clique em **Reconectar** na linha do dispositivo. Entre na sua co
 
 Só quem tem acesso a **Dispositivos** vê e usa **Reconectar**.
 
+## Forma de pagamento do WhatsApp
+
+A Meta cobra as mensagens do **WhatsApp Business API** na própria conta do WhatsApp (WABA), que precisa ter um **método de pagamento** cadastrado. Ao conectar o número e em cada **Verificar status na Meta**, o Ducke confere na Meta se a WABA tem de fato um método de pagamento; ter só a moeda definida não basta.
+
+Quando a WABA não tem método de pagamento, a Meta aponta erro no pagamento ou recusa um envio por falta de pagamento, a linha do dispositivo mostra o ícone de cartão **Sem Forma de Pagamento**. Clique nele para abrir a conta do WhatsApp no Meta Business e cadastrar o pagamento. Se a Meta não responder ao conectar o número, o ícone também aparece, por precaução.
+
+<img src="/prints/setup-device-payment-method.png" alt="Lista de dispositivos com o ícone Sem Forma de Pagamento na linha do WhatsApp" style={{ borderRadius: '0.5rem' }} />
+
+Depois de cadastrar o pagamento na Meta, abra **Verificar status na Meta** no dispositivo: o ícone some quando a Meta confirma o método de pagamento.
+
 ## Perfil do WhatsApp
 
 Nos dispositivos **WhatsApp Business API**, a ação **Editar perfil do WhatsApp** (menu de **Ações**) abre uma janela com o perfil comercial que os clientes veem no WhatsApp. Ela carrega o perfil atual da Meta e grava as alterações de volta.

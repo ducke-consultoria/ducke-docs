@@ -88,7 +88,9 @@ Os custos de **mensagens entregues** pela API oficial (marketing, utilidade, aut
 - Conversas originadas por anúncios **Click to WhatsApp** podem ter **72 horas** de entrega gratuita quando a Meta abre a janela correspondente; o Ducke ainda não exibe essa origem separadamente no inbox
 - Respostas do **Assistente Inteligente** são mensagens de **serviço** na Meta (quando dentro da janela) **e** consomem créditos Ducke de IA — produto diferente do **Meta Business Agent** cobrado por token pela própria Meta
 
-Se a Meta recusar um envio por problema no método de pagamento (código **131042**), o Ducke marca o dispositivo como sem pagamento e mostra o ícone de pagamento ao lado dele em **Configurações > Dispositivos**. Depois de corrigir o método de pagamento na Meta, abra o status do dispositivo para atualizar a verificação e o aviso some.
+Ao conectar o número, o Ducke consulta na Meta se a WABA tem de fato um método de pagamento cadastrado; ter só a moeda definida não basta. Quando não tem, ou quando a Meta não responde na hora, o dispositivo fica como sem pagamento e o ícone de pagamento aparece ao lado dele em **Configurações > Dispositivos**. Clique no ícone para abrir a conta do WhatsApp no Meta Business e cadastrar o pagamento.
+
+Se a Meta recusar um envio por problema no método de pagamento (código **131042**), ou apontar erro no método de pagamento (código **141006**), o Ducke também marca o dispositivo como sem pagamento e mostra o mesmo ícone. Depois de corrigir o método de pagamento na Meta, abra o status do dispositivo para atualizar a verificação e o aviso some.
 
 ---
 
