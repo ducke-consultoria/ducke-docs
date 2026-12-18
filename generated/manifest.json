@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T11:07:57.915Z",
+  "capturedAt": "2026-12-18T11:25:26.215Z",
   "prints": [
     {
       "id": "sign",
@@ -522,6 +522,15 @@
       "printFile": "setup-device-payment-method.png",
       "kind": "setup-device-payment-method",
       "mdxPath": "/prints/setup-device-payment-method.png"
+    },
+    {
+      "id": "setup-device-business-verification",
+      "module": "setup",
+      "title": "Dispositivo WhatsApp: empresa não verificada na Meta",
+      "crmRoute": "/setup?tab=devices",
+      "printFile": "setup-device-business-verification.png",
+      "kind": "setup-device-business-verification",
+      "mdxPath": "/prints/setup-device-business-verification.png"
     },
     {
       "id": "reports",

@@ -48,6 +48,18 @@ Quando a WABA não tem método de pagamento, a Meta aponta erro no pagamento ou 
 
 Depois de cadastrar o pagamento na Meta, abra **Verificar status na Meta** no dispositivo: o ícone some quando a Meta confirma o método de pagamento.
 
+## Verificação da empresa na Meta
+
+A Meta verifica a empresa dona da conta do WhatsApp (o portfólio no Gerenciador de Negócios). Empresas verificadas têm limites de envio maiores e podem pedir o selo de nome verificado. Ao conectar o número e em cada **Verificar status na Meta**, o Ducke lê essa verificação na Meta e mostra o resultado na linha do dispositivo:
+
+- **Selo de verificado** (ícone azul): a empresa está verificada.
+- **Empresa não verificada** com o botão **Verificar empresa**: a verificação não foi feita, está em análise ou foi recusada. O botão abre a Central de segurança do Gerenciador de Negócios da empresa certa, em uma nova aba, onde você inicia ou acompanha a verificação.
+- **Nada**: a Meta não informou a verificação (por exemplo, a conexão não tem permissão para ler esse dado) ou o status ainda não foi lido.
+
+<img src="/prints/setup-device-business-verification.png" alt="Lista de dispositivos com Empresa não verificada e o botão Verificar empresa na linha do WhatsApp" style={{ borderRadius: '0.5rem' }} />
+
+A verificação é feita pela Meta, não pelo Ducke. Depois que a Meta aprovar, abra **Verificar status na Meta** no dispositivo para trocar o botão pelo selo.
+
 ## Perfil do WhatsApp
 
 Nos dispositivos **WhatsApp Business API**, a ação **Editar perfil do WhatsApp** (menu de **Ações**) abre uma janela com o perfil comercial que os clientes veem no WhatsApp. Ela carrega o perfil atual da Meta e grava as alterações de volta.
