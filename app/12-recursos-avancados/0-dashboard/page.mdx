@@ -24,7 +24,7 @@ Cada aba é um painel com:
 
 ## Aba Geral
 
-<img src="/prints/dashboard.png" alt="Aba Geral do Dashboard com indicadores, gráficos de oportunidades e valor ganho, desempenho por origem e funil" style={{ borderRadius: '0.5rem' }} />
+<img src="/prints/dashboard.png" alt="Aba Geral do Dashboard com indicadores, gráficos de oportunidades e valor ganho, CAC e ROI, desempenho por origem e funil" style={{ borderRadius: '0.5rem' }} />
 
 ### Indicadores
 
@@ -43,6 +43,20 @@ Embaixo de cada indicador aparece a variação em relação ao **período anteri
 
 - **Oportunidades por período**: criadas, ganhas e perdidas em cada dia (ou semana).
 - **Valor ganho por período**: quanto foi ganho em cada dia (ou semana).
+- **CAC e ROI**: custo de aquisição e retorno sobre o investimento por origem ou grupo (veja abaixo).
+
+### CAC e ROI
+
+<img src="/prints/dashboard-cac-roi.png" alt="Painel CAC e ROI do Dashboard com barras de CAC, linha de ROI e a tabela com Investido, Ganhas, Faturado, CAC e ROI por origem" style={{ borderRadius: '0.5rem' }} />
+
+O gráfico combina o **CAC** (custo de aquisição por cliente, em barras, eixo esquerdo em R$) e o **ROI** (retorno sobre o investimento, em linha, eixo direito em %) de cada origem ou grupo. A tabela abaixo mostra os números de cada um.
+
+- **Investido**: soma dos investimentos cadastrados na aba [Investimentos da origem](/3-gestao-de-leads/3-organizacao-de-leads/5-investimentos-da-origem) com data dentro do período.
+- **Ganhas** e **Faturado**: oportunidades ganhas no período e a soma do valor delas.
+- **CAC** = Investido ÷ Ganhas.
+- **ROI** = (Faturado − Investido) ÷ Investido. Exemplo: investido R$ 1.000 e 4 ganhas somando R$ 3.000 → CAC de R$ 250 e ROI de 200%.
+
+Sem investimento no período, CAC e ROI aparecem vazios (**—**); com investimento e nenhuma ganha, o CAC fica vazio e o ROI é −100%. Use **Por origem** para ver as origens do grupo selecionado (ou só a origem filtrada) e **Por grupo** para comparar todos os grupos a que você tem acesso. O filtro de etiquetas não vale para este painel, porque o investimento é da origem. Os mesmos números, com a opção de multiplicar o faturado por um período em meses, estão nos [relatórios de Investimentos](/12-recursos-avancados/5-relatorios#investimentos).
 
 ### Desempenho por origem
 
