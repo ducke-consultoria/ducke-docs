@@ -1,0 +1,64 @@
+---
+title: 'Auditoria de dados'
+order: 16
+---
+
+import { Callout } from 'nextra/components'
+
+# Auditoria de dados
+
+A aba **Auditoria de dados** procura registros inconsistentes da operação: conversas, mensagens, oportunidades e agendamentos que ficaram com um vínculo quebrado. Esses registros costumam causar erros como uma conversa que não abre no Chat ou uma oportunidade que some do quadro. Na aba você vê quantos existem, abre cada um e escolhe corrigir ou apagar.
+
+<img src="/prints/setup-data-audit.png" alt="Aba Auditoria de dados com as verificações e a quantidade de registros de cada uma" style={{ borderRadius: '0.5rem' }} />
+
+## Como acessar
+
+1. Abra **Configuração** no menu.
+2. Selecione a aba **Auditoria de dados**.
+
+A aba segue o perfil de acesso em **Configuração → Auditoria de dados**:
+
+- **Leitura:** vê as verificações e os registros.
+- **Escrita:** também vê o botão **Corrigir**.
+- **Exclusão:** também vê o botão **Apagar**.
+
+Quem não tem leitura não vê a aba. O dono da operação tem tudo.
+
+## O que é verificado
+
+Cada verificação olha só a operação ativa. Nada de outra operação aparece nem é alterado.
+
+| Verificação | O que encontra | Corrigir |
+|---|---|---|
+| Conversas sem dispositivo | Conversas que não estão ligadas a nenhum número. Os testes de assistente não contam. | Não |
+| Conversas com dispositivo de outra operação | Conversas desta operação ligadas a um número de outra. | Não |
+| Conversas com dispositivo arquivado ou inativo | Conversas de um número arquivado ou desconectado. | Não |
+| Conversas sem número | Conversas sem o número do dispositivo ou do contato. | Não |
+| Mensagens gravadas em outra operação | Mensagens de conversas desta operação gravadas como se fossem de outra. | Passam para esta operação |
+| Oportunidades com etapa de outra origem | Oportunidades cuja etapa pertence a outra origem, por isso não aparecem no quadro. | Vão para a primeira etapa da própria origem |
+| Oportunidades com origem ou etapa de outra operação | Oportunidades ligadas a uma origem ou etapa de outra operação. | Não |
+| Agendamentos ligados a outra operação | Agendamentos ligados a oportunidade, origem de agendamento ou tipo de atividade de outra operação. | Perdem o vínculo errado e continuam na agenda |
+
+O ícone de informação ao lado de cada verificação resume o que ela procura. Sem registros, a linha mostra **Nenhum problema**.
+
+## Ver os registros
+
+Clique no ícone de olho da verificação. A janela mostra até 50 registros, os mais recentes primeiro, com o detalhe do que está errado e a data. O botão de abrir leva a conversa para o **Chat** e abre a janela da oportunidade. Agendamentos aparecem com a descrição e a data, sem atalho.
+
+## Corrigir ou apagar
+
+1. Clique em **Corrigir** (varinha) ou **Apagar** (lixeira) na verificação.
+2. A confirmação mostra quantos registros serão alterados.
+3. Clique em **Confirmar**. A contagem é atualizada em seguida.
+
+A ação vale para todos os registros da verificação. Apagar usa a mesma exclusão do resto do sistema: a conversa sai com as mensagens e a mídia guardada, a oportunidade sai com os anexos e o agendamento sai com o histórico.
+
+<Callout type="warning">
+  Apagar não tem volta. Confira os registros antes de confirmar.
+</Callout>
+
+Cada correção e cada exclusão aparece na aba [Auditoria operacional](/10-configuracao-do-sistema/14-auditoria-operacional) como **Dados corrigidos** ou **Dados apagados**, com a verificação e a quantidade. Nada é corrigido nem apagado sem alguém confirmar.
+
+## Dados antigos
+
+Para apagar arquivos, chats e oportunidades parados há muito tempo, use a limpeza da aba [Arquivos](/10-configuracao-do-sistema/15-arquivos). O atalho **Abrir Arquivos** no topo da Auditoria de dados aparece para quem pode abrir aquela aba.

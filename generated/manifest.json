@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T16:59:26.776Z",
+  "capturedAt": "2026-12-18T17:24:01.718Z",
   "prints": [
     {
       "id": "sign",
@@ -927,6 +927,15 @@
       "printFile": "setup-storage.png",
       "kind": "page",
       "mdxPath": "/prints/setup-storage.png"
+    },
+    {
+      "id": "setup-data-audit",
+      "module": "configuracao",
+      "title": "Auditoria de dados (Setup)",
+      "crmRoute": "/setup?tab=data-audit",
+      "printFile": "setup-data-audit.png",
+      "kind": "setup-data-audit",
+      "mdxPath": "/prints/setup-data-audit.png"
     },
     {
       "id": "setup-operation-package",
