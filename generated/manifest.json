@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-16T16:18:14.286Z",
+  "capturedAt": "2026-12-18T10:13:43.138Z",
   "prints": [
     {
       "id": "sign",
@@ -504,6 +504,15 @@
       "printFile": "setup-device-whatsapp-profile.png",
       "kind": "setup-device-whatsapp-profile",
       "mdxPath": "/prints/setup-device-whatsapp-profile.png"
+    },
+    {
+      "id": "setup-device-meta-connection-error",
+      "module": "setup",
+      "title": "Dispositivo WhatsApp: erro de conexão com a Meta",
+      "crmRoute": "/setup?tab=devices",
+      "printFile": "setup-device-meta-connection-error.png",
+      "kind": "setup-device-meta-connection-error",
+      "mdxPath": "/prints/setup-device-meta-connection-error.png"
     },
     {
       "id": "reports",

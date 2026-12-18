@@ -23,6 +23,21 @@ Enquanto o histórico é importado, a lista de dispositivos mostra **Importando 
 
 Para o histórico chegar, o campo **history** do webhook precisa estar assinado no aplicativo da Meta (painel do app → WhatsApp → Configuração).
 
+## Erro de conexão com a Meta
+
+Um número do **WhatsApp Business API** depende de um acesso que a Meta concede ao Ducke. Quando a Meta recusa esse acesso (o token expirou ou foi invalidado, a sessão da conta expirou ou o Ducke perdeu a permissão na conta do WhatsApp), os envios por esse número falham. O problema está na conexão com a Meta, não no Ducke nem no contato.
+
+O Ducke percebe a falha num envio, no retorno de status da mensagem ou em **Verificar status na Meta**, e então:
+
+- a linha do dispositivo mostra **Erro na Meta**. Ao passar o mouse, aparecem o motivo, o código da Meta e a data;
+- o dono da empresa e os usuários do dispositivo recebem no sino: "A conexão do número … com a Meta falhou: … Reconecte em Configurações › Dispositivos." Clicar no aviso abre **Dispositivos**. O aviso vem no máximo uma vez a cada 24 horas por dispositivo, mesmo que outros envios falhem.
+
+<img src="/prints/setup-device-meta-connection-error.png" alt="Lista de dispositivos com o aviso Erro na Meta e o botão Reconectar na linha do WhatsApp" style={{ borderRadius: '0.5rem' }} />
+
+Para resolver, clique em **Reconectar** na linha do dispositivo. Entre na sua conta da Meta e escolha **o mesmo número**: o dispositivo continua o mesmo, com as conversas e as configurações, e recebe um novo acesso. Se escolher outro número, o Ducke recusa a reconexão. O aviso **Erro na Meta** some quando a reconexão termina, quando um envio volta a funcionar ou quando **Verificar status na Meta** responde sem erro.
+
+Só quem tem acesso a **Dispositivos** vê e usa **Reconectar**.
+
 ## Perfil do WhatsApp
 
 Nos dispositivos **WhatsApp Business API**, a ação **Editar perfil do WhatsApp** (menu de **Ações**) abre uma janela com o perfil comercial que os clientes veem no WhatsApp. Ela carrega o perfil atual da Meta e grava as alterações de volta.
