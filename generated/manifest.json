@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T12:53:41.266Z",
+  "capturedAt": "2026-12-18T13:14:23.404Z",
   "prints": [
     {
       "id": "sign",
@@ -621,6 +621,15 @@
       "printFile": "report-average-time-by-stage.png",
       "kind": "report-view",
       "mdxPath": "/prints/report-average-time-by-stage.png"
+    },
+    {
+      "id": "report-sales-funnel",
+      "module": "relatorios",
+      "title": "Funil de Vendas",
+      "crmRoute": "/reports",
+      "printFile": "report-sales-funnel.png",
+      "kind": "report-view",
+      "mdxPath": "/prints/report-sales-funnel.png"
     },
     {
       "id": "report-origin-stage-task-progress",
