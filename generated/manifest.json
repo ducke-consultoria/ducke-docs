@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T10:13:43.138Z",
+  "capturedAt": "2026-12-18T10:46:45.623Z",
   "prints": [
     {
       "id": "sign",
@@ -684,6 +684,15 @@
       "printFile": "assistants-node-agent-tools.png",
       "kind": "assistants-node-agent-tools",
       "mdxPath": "/prints/assistants-node-agent-tools.png"
+    },
+    {
+      "id": "assistants-variable-window",
+      "module": "assistentes",
+      "title": "Janela de variável do assistente",
+      "crmRoute": "/assistants",
+      "printFile": "assistants-variable-window.png",
+      "kind": "assistants-variable-window",
+      "mdxPath": "/prints/assistants-variable-window.png"
     },
     {
       "id": "assistants-test-panel",
