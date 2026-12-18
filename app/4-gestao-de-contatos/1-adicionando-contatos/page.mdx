@@ -27,6 +27,26 @@ Para cada contato, você pode registrar:
 - Departamento
 - Observações
 
+## Vários telefones e e-mails
+
+Um contato pode ter mais de um telefone e mais de um e-mail. No modal do contato (lápis do contato na aba **Contatos**, ou **Adicionar Contato**):
+
+1. Clique em **Adicionar telefone** ou **Adicionar e-mail** para abrir mais um campo abaixo do principal.
+2. Use a **estrela** ao lado de um telefone ou e-mail adicional para torná-lo o principal. O antigo principal passa a ser adicional.
+3. Use a **lixeira** para remover um adicional.
+4. Clique em **Salvar**.
+
+<img src="/prints/leads-contato-telefones-adicionais.png" alt="Modal Editar Contato com um telefone e um e-mail adicionais, cada um com a estrela para tornar principal e a lixeira" />
+
+O que cada um faz:
+
+- **Busca:** a pesquisa de oportunidades (quadro e lista) e o Ducke AI encontram a oportunidade por qualquer telefone ou e-mail do contato.
+- **Conversas:** uma conversa de WhatsApp vinda de um telefone adicional fica ligada à oportunidade, como a do principal: aparece no filtro de oportunidade do Atendimento e cada mensagem recebida atualiza a última interação.
+- **Campanhas:** campanhas de WhatsApp, SMS e e-mail, lembretes de agendamento e mensagens de aniversário vão só para o telefone e o e-mail **principais**.
+- **Opt-out e exportação:** o opt-out da oportunidade coloca também os telefones adicionais na lista de não contatar, e a exportação de oportunidades traz todos os telefones e e-mails.
+
+O mesmo telefone ou e-mail não pode estar em dois contatos da mesma oportunidade.
+
 ## Instagram do contato
 
 No campo **Instagram** você pode informar o @ do contato (`@usuario`, `usuario` ou o link do perfil). O Ducke guarda o @ em minúsculas e sem o "@". Assim, as conversas do Instagram desse @ ficam ligadas ao lead certo, como acontece com o telefone no WhatsApp: o filtro de lead no Atendimento mostra a conversa e cada mensagem recebida atualiza a última interação do lead. O campo também pode ser importado por planilha, aparece na exportação de leads e pode ser usado como `{{contact.instagram}}` em mensagens.

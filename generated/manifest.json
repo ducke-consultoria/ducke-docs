@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T15:47:02.143Z",
+  "capturedAt": "2026-12-18T16:08:30.425Z",
   "prints": [
     {
       "id": "sign",
@@ -216,6 +216,15 @@
       "printFile": "leads-campos-extras.png",
       "kind": "leads-extra-fields",
       "mdxPath": "/prints/leads-campos-extras.png"
+    },
+    {
+      "id": "leads-contact-channels",
+      "module": "leads",
+      "title": "Contato com telefone e e-mail adicionais",
+      "crmRoute": "/leads",
+      "printFile": "leads-contato-telefones-adicionais.png",
+      "kind": "leads-contact-channels",
+      "mdxPath": "/prints/leads-contato-telefones-adicionais.png"
     },
     {
       "id": "leads-convert-client",
