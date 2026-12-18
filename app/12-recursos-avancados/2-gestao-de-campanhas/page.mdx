@@ -52,6 +52,10 @@ O **dono da operação** vê **Exportar campanhas**. O arquivo inclui todas as c
 
 Na criação (pela lista de campanhas ou pelo menu da coluna no quadro), os destinatários seguem os **filtros atuais do modal** — origem, etapa, status, busca, tags e usuário responsável — não um recorte antigo do quadro.
 
+Só **Grupo** e **Origem** são obrigatórios. Com os dois escolhidos, a tabela já mostra as oportunidades da origem e o botão **Próximo** fica liberado. **Estágio** e **Status** são opcionais: vazios, entram as oportunidades de **todos os estágios** e de **todos os status** da origem. Para voltar a todos os estágios depois de escolher um, selecione **Todos os estágios** na lista. Ao trocar de grupo ou de origem, o estágio escolhido é limpo.
+
+<img src="/prints/campaign-modal-publico.png" alt="Modal Criar Campanha com só grupo e origem escolhidos, estágio e status em Todos e as oportunidades da origem listadas" style={{ borderRadius: '0.5rem' }} />
+
 - **Algumas linhas marcadas** na tabela: a campanha inclui só essas leads.
 - **Selecionar todas** ou **nenhuma linha marcada**: entram todas as leads que batem nos filtros atuais. Não é preciso enviar a lista de IDs.
 - O **dispositivo/número** é só de onde a mensagem sai. Escolher o WhatsApp do usuário X **não** substitui o filtro de responsável.
@@ -73,7 +77,7 @@ Use o agendamento quando quiser um **único** disparo em uma data e hora, sem re
 
 Use recorrência quando quiser um **gotejamento** contínuo em vez de disparar todas as leads de uma vez.
 
-Exemplo: todo dia útil às **08:00**, pegar as **30** leads mais antigas da origem X (no estágio/status filtrados) e movê-las para o estágio de destino após o envio.
+Exemplo: todo dia útil às **08:00**, pegar as **30** leads mais antigas da origem X (no estágio e status filtrados, ou em todos quando ficam vazios) e movê-las para o estágio de destino após o envio.
 
 1. No modal de criação, ative **Campanha recorrente**.
 2. Escolha os **dias da semana**, o **horário** (fuso `America/Sao_Paulo`) e o **tamanho do lote**.

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T11:48:01.708Z",
+  "capturedAt": "2026-12-18T12:53:41.266Z",
   "prints": [
     {
       "id": "sign",
@@ -459,6 +459,15 @@
       "printFile": "campaign-instagram-stories.png",
       "kind": "instagram-campaign-stories",
       "mdxPath": "/prints/campaign-instagram-stories.png"
+    },
+    {
+      "id": "campaign-create-audience",
+      "module": "campanhas",
+      "title": "Modal de campanha: público só com grupo e origem",
+      "crmRoute": "/campaign",
+      "printFile": "campaign-modal-publico.png",
+      "kind": "campaign-create-audience",
+      "mdxPath": "/prints/campaign-modal-publico.png"
     },
     {
       "id": "campaign-create-scheduled",
