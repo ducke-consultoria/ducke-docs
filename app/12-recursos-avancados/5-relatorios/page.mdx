@@ -11,7 +11,7 @@ A área de **Relatórios** permite extrair visões analíticas dos dados do CRM 
 
 ## O que você pode fazer
 
-- Gerar relatórios pré-configurados por categoria (Oportunidades, Vendas, Agenda).
+- Gerar relatórios pré-configurados por categoria (Oportunidades, Vendas, Agenda, Investimentos).
 - Filtrar por período, grupo, origem, responsável, tags ou status.
 - Exportar o resultado atual para XLSX.
 
@@ -158,6 +158,28 @@ Agendamentos abertos, vencidos e por vencer agrupados por usuário e equipe.
 Oportunidades que não tiveram agendamentos recentes — útil para priorizar follow-up.
 
 <img src="/prints/report-leads-without-booking.png" alt="Relatório Oportunidades sem Agendamentos recentes" style={{ borderRadius: '0.5rem' }} />
+
+## Investimentos
+
+Os relatórios desta categoria comparam o que foi investido em cada origem (aba **Investimentos** da configuração da origem, veja [Investimentos da origem](/3-gestao-de-leads/3-organizacao-de-leads/5-investimentos-da-origem)) com as oportunidades **ganhas**. Valores em reais e porcentagem, com duas casas decimais.
+
+- **Investido**: soma dos investimentos com data dentro do período do calendário. No relatório por grupo, soma as origens do grupo.
+- **Ganhas**: oportunidades com estado **Ganho** e data de ganho dentro do período, com a mesma visibilidade dos outros relatórios (quem não é dono da empresa vê as suas, as da equipe e as sem responsável).
+- Aparecem todos os grupos ou origens a que você tem acesso; clique no título de uma coluna para ordenar.
+
+### Custo de Aquisição de Clientes por Grupo / por Origem
+
+**CAC** é o valor investido dividido pela quantidade de oportunidades ganhas no período. Sem nenhuma ganha no período, o CAC fica vazio. No relatório por origem, o nome aparece como **Grupo - Origem**.
+
+<img src="/prints/report-cac-by-origin.png" alt="Relatório Custo de Aquisição de Clientes por Origem com as colunas Nome, Investido e CAC" style={{ borderRadius: '0.5rem' }} />
+
+### Retorno sobre Investimento por Grupo / por Origem
+
+- **Faturado**: soma do campo **Valor** das oportunidades ganhas no período, multiplicada pelo **Período**.
+- **Período**: filtro de 1 a 12 meses (padrão 1). Para receita recorrente, escolha quantos meses de mensalidade considerar: com 12, uma venda de R$ 100 por mês conta R$ 1.200.
+- **ROI** = (Faturado − Investido) ÷ Investido × 100. Exemplo: investido R$ 1.000, ganhas somando R$ 1.500 e período 2 → faturado R$ 3.000 e ROI de 200%. Sem investimento no período, o ROI fica vazio.
+
+<img src="/prints/report-roi-by-origin.png" alt="Relatório Retorno sobre Investimento por Origem com as colunas Nome, Investido, Faturado e ROI" style={{ borderRadius: '0.5rem' }} />
 
 ## Boas práticas
 

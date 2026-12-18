@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T14:28:38.898Z",
+  "capturedAt": "2026-12-18T14:56:28.801Z",
   "prints": [
     {
       "id": "sign",
@@ -198,6 +198,15 @@
       "printFile": "leads-instrucoes-do-estagio.png",
       "kind": "leads-stage-instructions",
       "mdxPath": "/prints/leads-instrucoes-do-estagio.png"
+    },
+    {
+      "id": "leads-origin-investments",
+      "module": "leads",
+      "title": "Aba Investimentos na configuração da origem",
+      "crmRoute": "/leads",
+      "printFile": "leads-investimentos-da-origem.png",
+      "kind": "leads-origin-investments",
+      "mdxPath": "/prints/leads-investimentos-da-origem.png"
     },
     {
       "id": "leads-extra-fields",
@@ -630,6 +639,24 @@
       "printFile": "report-sales-funnel.png",
       "kind": "report-view",
       "mdxPath": "/prints/report-sales-funnel.png"
+    },
+    {
+      "id": "report-cac-by-origin",
+      "module": "relatorios",
+      "title": "Custo de Aquisição de Clientes por Origem",
+      "crmRoute": "/reports",
+      "printFile": "report-cac-by-origin.png",
+      "kind": "report-view",
+      "mdxPath": "/prints/report-cac-by-origin.png"
+    },
+    {
+      "id": "report-roi-by-origin",
+      "module": "relatorios",
+      "title": "Retorno sobre Investimento por Origem",
+      "crmRoute": "/reports",
+      "printFile": "report-roi-by-origin.png",
+      "kind": "report-view",
+      "mdxPath": "/prints/report-roi-by-origin.png"
     },
     {
       "id": "report-origin-stage-task-progress",
