@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T16:08:30.425Z",
+  "capturedAt": "2026-12-18T16:37:55.318Z",
   "prints": [
     {
       "id": "sign",
@@ -288,6 +288,15 @@
       "printFile": "chat-instagram-window.png",
       "kind": "chat-instagram-window",
       "mdxPath": "/prints/chat-instagram-window.png"
+    },
+    {
+      "id": "chat-sem-dispositivo",
+      "module": "chat",
+      "title": "Chat — iniciar conversa sem dispositivo conectado",
+      "crmRoute": "/leads",
+      "printFile": "chat-sem-dispositivo.png",
+      "kind": "chat-no-devices",
+      "mdxPath": "/prints/chat-sem-dispositivo.png"
     },
     {
       "id": "notas-mencao",
