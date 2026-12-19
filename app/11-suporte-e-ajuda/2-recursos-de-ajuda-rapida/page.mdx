@@ -17,8 +17,9 @@ Ele pode:
 
 - Explicar telas e fluxos com base na documentação
 - Indicar onde ficar cada área do CRM
-- Consultar dados que você já tem permissão de ler (oportunidades, agendamentos, clientes, conversas do chat, campanhas, métricas de atendimento, Dashboard geral/funil, cobrança/Operação e os relatórios da tela Relatórios) e montar tabelas ou gráficos quando fizer sentido
-- Cruzar dados que você já pode abrir e montar tabela ou gráfico: por exemplo mensagens por etapa, valor por origem, agendamentos por status, campanhas ou clientes, com até dois agrupamentos. O assistente mostra quantidades e rótulos, não o texto das mensagens, e não executa SQL nem altera registros
+- Consultar os dados de todas as telas que você tem permissão de ler (Início, Automação, Dashboard, Relatórios, Agendamentos, Oportunidades, Prospecção, Clientes, Vendas, Produtos, Assistentes, Chat, Campanhas e Configurações) e montar tabelas ou gráficos quando fizer sentido. O que o seu perfil não pode ver também fica fora do Ducke AI
+- Responder com os números calculados, e não com "abra a tela X": por exemplo "quantas oportunidades estão em cada estágio?", "quanto vendemos este mês por produto?" ou "quanto cada vendedor vendeu no mês?". No fim da resposta ele diz de onde vieram os dados e o período considerado (por exemplo "Fonte: Vendas, Data da Venda de 01/12 a 19/12"). A venda não tem vendedor no CRM, então o valor por vendedor vem das oportunidades ganhas por responsável, e o Ducke AI avisa isso
+- Cruzar dados que você já pode abrir e montar tabela ou gráfico: por exemplo mensagens por etapa, valor por origem, agendamentos por status, campanhas ou clientes, com até dois agrupamentos. O assistente mostra quantidades e rótulos, não o texto das mensagens, e não executa SQL
 - Montar um gráfico de **dias sem interação** das oportunidades abertas (dias desde a última atividade). Isso é diferente do relatório **Oportunidades Atrasadas**, que só lista cards que já passaram do SLA do estágio
 - Sugerir o relatório ou a tela certa do produto quando a pergunta for analítica (ex.: cliente esperando no chat → Dashboard → Atendimento ou conversas não lidas; cards com SLA estourado → Oportunidades Atrasadas; conversão/motivos de perda/tempo no funil → Relatórios com números; funil/KPIs → Dashboard; disparos com erro → Campanhas)
 - Informar status do **Assistente Inteligente** (pacote, créditos, fluxos e onde estão ligados) e da **assinatura/trial** da operação — sem confundir com a cota do Ducke AI
@@ -26,7 +27,8 @@ Ele pode:
 - Saber em qual tela você está e qual registro está aberto (lead, campanha, agendamento, conversa ou origem). Com um lead aberto, pergunte "quantos dias sem interação este lead tem?" sem dizer o nome. O Ducke AI recebe só a tela e o identificador do registro e lê os dados pelas mesmas permissões que você tem; se você não puder ver o registro, ele não responde sobre ele
 - Explicar erros dos avisos (toasts), inclusive com a ação **Explicar**
 - Explicar erros de **mensagem que não saiu** no chat: no ícone de erro da mensagem, use **Explicar com o Ducke AI**. O assistente usa o erro do canal (WhatsApp, Instagram ou outra integração) para dizer se você precisa mudar a forma de enviar (por exemplo, janela de 24 horas fechada) ou se parece falha do produto
-- Abrir o formulário de **novo lead**, **novo agendamento** ou **nova campanha** já preenchido (veja [Pedir ao Ducke AI para preencher um formulário](#pedir-ao-ducke-ai-para-preencher-um-formulario))
+- Criar uma **oportunidade**, um **agendamento**, um **cliente** ou um **produto** depois que você clica em **Confirmar** (veja [Pedir ao Ducke AI para criar um registro](#pedir-ao-ducke-ai-para-criar-um-registro))
+- Abrir o formulário de **novo lead**, **novo agendamento**, **nova campanha**, **novo cliente** ou **novo produto** já preenchido, e os diálogos **Mover Oportunidade** e **Copiar Oportunidade** com o destino escolhido (veja [Pedir ao Ducke AI para preencher um formulário](#pedir-ao-ducke-ai-para-preencher-um-formulario))
 - Alterar dados de uma **oportunidade** sem salvar, para você conferir antes (veja [Pedir ao Ducke AI para alterar uma oportunidade](#pedir-ao-ducke-ai-para-alterar-uma-oportunidade))
 - Montar ou ajustar um **Assistente Inteligente** numa cópia, sem mexer no que já está funcionando (veja [Pedir ao Ducke AI para montar um assistente](#pedir-ao-ducke-ai-para-montar-um-assistente))
 - Gerar um **relatório JSON** para enviar ao [suporte humanizado](/11-suporte-e-ajuda/1-suporte-humanizado)
@@ -37,12 +39,27 @@ Ele pode:
 O **Ducke AI** é o copiloto de **suporte do produto**. Ele é diferente do **Assistente Inteligente** de conversas (WhatsApp/fluxos e créditos).
 </Callout>
 
+### Pedir ao Ducke AI para criar um registro
+
+Peça, por exemplo: "cria o cliente ACME, CNPJ 12.345.678/0001-90, em Curitiba", "cadastra o produto Plano Anual", "cria a oportunidade João, telefone 11999999999, na origem Site" ou "marca uma reunião amanhã às 10h". O Ducke AI responde com um cartão **Criar cliente** (ou oportunidade, agendamento, produto) que mostra exatamente o que será gravado, com os botões **Confirmar** e **Cancelar**.
+
+![Ducke AI propondo criar um cliente, com os botões Confirmar e Cancelar](/prints/ai-support-confirm-action.png)
+
+- **Nada é gravado antes de Confirmar.** Ao confirmar, o registro é criado uma única vez, com as mesmas regras e permissões da tela, e o cartão passa a mostrar **Criado** com o botão **Abrir**. **Cancelar** descarta a proposta sem gravar nada.
+- Ao reabrir a conversa, o cartão mostra se o registro foi criado ou cancelado, e não deixa confirmar de novo. Uma proposta não confirmada em 24 horas vence; peça ao Ducke AI para propor de novo.
+- Oportunidade: nome, telefone, origem e etapa (sem etapa, a primeira da origem). Agendamento: descrição, data, horário (sem horário, dia inteiro) e duração; o agendamento fica com você como responsável. Cliente: nome, CPF/CNPJ e endereço. Produto: nome e descrição.
+- Só aparece para quem tem permissão de **escrita** na tela (Oportunidades, Agendamentos, Clientes ou Produtos); sem ela, o Ducke AI explica que falta acesso.
+- Se preferir revisar tudo no formulário antes de salvar, diga "só preenche" ou "abre o formulário": o Ducke AI abre o modal preenchido, como descrito abaixo. Campanhas são sempre preenchidas no formulário.
+- O Ducke AI não altera nem exclui registros sozinho: alterações vêm preenchidas para você salvar, e exclusões você faz na tela.
+
 ### Pedir ao Ducke AI para preencher um formulário
 
-Peça, por exemplo: "cria um lead João, telefone 11999999999, na origem Site". O Ducke AI responde com um cartão mostrando os dados entendidos e o CRM já abre o modal com os campos preenchidos, levando você à tela certa (Oportunidades, Agendamentos ou Campanhas) se for preciso. Se fechar o modal, clique em **Abrir formulário** no cartão para abri-lo de novo. Ao reabrir uma conversa antiga, nenhum modal abre sozinho.
+Peça, por exemplo: "abre um novo lead João, telefone 11999999999, na origem Site, que eu confiro" ou "preenche um novo cliente ACME". O Ducke AI responde com um cartão mostrando os dados entendidos e o CRM já abre o modal com os campos preenchidos, levando você à tela certa (Oportunidades, Agendamentos, Campanhas, Clientes ou Produtos) se for preciso. Se fechar o modal, clique em **Abrir formulário** no cartão para abri-lo de novo. Ao reabrir uma conversa antiga, nenhum modal abre sozinho.
 
 - **Nada é salvo sozinho.** Confira os dados e clique em **Salvar**. A gravação segue as mesmas regras e permissões de sempre.
 - Para o lead, o Ducke AI pode indicar nome, telefone, origem e etapa. Se a origem ou a etapa citada não existir, o modal abre na origem atual, sem etapa escolhida.
+- Para o cliente, pode indicar nome, CPF/CNPJ, CEP, endereço, bairro, cidade e estado; para o produto, nome e descrição.
+- Para mover ou copiar uma oportunidade, peça "move a oportunidade João para a origem Site, etapa Proposta" (ou "copia"). O diálogo **Mover Oportunidade** (ou **Copiar Oportunidade**) abre em qualquer tela com grupo, origem e etapa de destino já escolhidos; nada muda até você clicar em **Mover** (ou **Copiar**). Na cópia, responsáveis e **Copiar Contatos** ficam para você escolher.
 - Para o agendamento, pode indicar descrição, data e horário. Para a campanha, o nome e a origem e etapa cujos leads formam o público; pedidos como "cria uma campanha para a etapa que mais tem leads no meu quadro" são resolvidos pelo Ducke AI consultando o funil, e ele diz qual etapa escolheu.
 - Só vale para quem tem permissão de **escrita** na tela: sem ela, o Ducke AI explica que você não pode criar aquilo e nenhum formulário abre.
 - Na resposta, o Ducke AI lista os campos que preencheu e pergunta se está tudo certo. Quem salva é você, no botão **Salvar** do modal; se fechar sem salvar, nada é criado.

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T02:52:17.238Z",
+  "capturedAt": "2026-12-19T05:13:40.365Z",
   "prints": [
     {
       "id": "sign",
@@ -1089,6 +1089,15 @@
       "printFile": "ai-support-chat.png",
       "kind": "ai-support-drawer",
       "mdxPath": "/prints/ai-support-chat.png"
+    },
+    {
+      "id": "ai-support-confirm-action",
+      "module": "suporte",
+      "title": "Ducke AI — Confirmar criação de registro",
+      "crmRoute": "/clients",
+      "printFile": "ai-support-confirm-action.png",
+      "kind": "ai-support-confirm-action",
+      "mdxPath": "/prints/ai-support-confirm-action.png"
     },
     {
       "id": "prospecting-find",
