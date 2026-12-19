@@ -18,4 +18,9 @@ order: 7
 4. **Max Tokens / Max Completion Tokens**: limite de tokens por resposta conforme o que o modelo permite.
 5. **Temperatura** (somente quando o modelo permite): controla aleatoriedade (próximo de 0 = mais rigoroso; 0,5–1 = mais criativo).
 6. Se um modelo antigo sumir do catálogo, o agente marca o valor como **indisponível** — escolha outro modelo antes de salvar.
+
+   * Quando o provedor aposenta um modelo, a Ducke tira esse modelo da lista e move sozinha os agentes que o usavam para um modelo atual. Os modelos **GPT-4o**, **GPT-4o Mini**, **GPT-4.1** e **GPT-4.1 Mini**, aposentados pela OpenAI em 14/01/2027, passaram para o **GPT-5.4 Mini** com esforço de raciocínio **Baixo**, e os agentes seguem respondendo sem nenhum ajuste.
+   * Novos agentes já começam no **GPT-5.4 Mini** com esforço **Baixo**.
 7. Monitore o consumo em **Relatórios** / créditos da operação para ajustar o uso conforme orçamento.
+
+<img src="/prints/assistants-node-agent-tools.png" alt="Configurações do Agente com o seletor de modelo" />
