@@ -31,6 +31,17 @@ Mostra o histórico da conversa selecionada, com suporte a texto, mídia e templ
 
 Se uma mensagem de saída falhar, o ícone de erro abre o detalhe do código do canal. Use **Explicar com o Ducke AI** para o assistente dizer se a falha é de regra do canal (por exemplo, janela de conversa encerrada) ou se parece um problema do produto — e o que fazer em seguida.
 
+O código **131026** (mensagem não entregável) significa que o WhatsApp não conseguiu entregar a resposta ao contato. As causas mais comuns são: o número não tem WhatsApp ou o contato trocou de número, o contato não aceitou os termos mais recentes do WhatsApp, ou usa uma versão desatualizada do aplicativo. Confirme o número com o contato por outro canal antes de tentar de novo.
+
+#### Mensagens que o WhatsApp não repassa
+
+Algumas mensagens chegam sem o conteúdo, porque a API do WhatsApp não entrega esse tipo ao CRM (por exemplo enquete, mensagem de visualização única ou mensagem editada). Elas aparecem assim:
+
+- **[Mensagem não suportada]**, seguida de uma explicação: o contato enviou algo que só pode ser visto no próprio WhatsApp. Peça que ele envie o conteúdo em texto.
+- **Mensagem sem conteúdo**, com um ícone de informação: mensagens desse tipo recebidas antes desta melhoria. Passe o mouse (ou toque) no ícone para ver a explicação.
+
+Outros tipos aparecem com um texto próprio: **[Localização]** com o nome, o endereço e o endereço do mapa; o aviso do WhatsApp quando o contato troca de número; **[Pedido do catálogo]**; **[Resposta de formulário]**; e **[O contato abriu a conversa pela primeira vez, sem escrever]**.
+
 ### Painel do lead (direita)
 
 Ao vincular a conversa a um lead, você visualiza e edita dados do negócio, notas, histórico e o [checklist de tarefas da etapa](/3-gestao-de-leads/4-tarefas-da-etapa/2-checklist-do-lead) sem trocar de tela. No chat o checklist começa fechado — abra pelo botão de tarefas quando precisar marcar itens.
