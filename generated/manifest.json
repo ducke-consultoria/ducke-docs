@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T05:13:40.365Z",
+  "capturedAt": "2026-12-24T05:46:09.001Z",
   "prints": [
     {
       "id": "sign",
@@ -63,6 +63,15 @@
       "printFile": "home.png",
       "kind": "page",
       "mdxPath": "/prints/home.png"
+    },
+    {
+      "id": "loading-skeleton",
+      "module": "inicio",
+      "title": "Tela carregando (esboço do conteúdo)",
+      "crmRoute": "/clients",
+      "printFile": "carregamento-esboco.png",
+      "kind": "loading-skeleton",
+      "mdxPath": "/prints/carregamento-esboco.png"
     },
     {
       "id": "leads",
