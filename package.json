@@ -1,6 +1,7 @@
 {
   "version": "49.1.0",
   "scripts": {
+    "postinstall": "node scripts/patchNextraZod.mjs",
     "dev": "next --turbopack",
     "build": "next build",
     "postbuild": "pagefind --site .next/server/app --output-path public/_pagefind && node scripts/buildAiIndex.mjs",
@@ -21,6 +22,6 @@
   },
   "overrides": {
     "katex": "^0.18.2",
-    "zod": "4.3.6"
+    "zod": "4.6.7"
   }
 }
